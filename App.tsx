@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -277,6 +278,7 @@ const App: React.FC = () => {
         onNavigate={navigateTo}
         currentView={currentView}
       />
+      <Analytics />
     </div>
   );
 };
